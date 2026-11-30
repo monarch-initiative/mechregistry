@@ -24,8 +24,8 @@ domains:
   - microbiology
 record_type: an antimicrobial chemical structure
 record_count: 3125
-record_count_date: 2026-11-23
-record_count_commit: 6ec4c26ca0b650f895b4e3d7d642e5d9eb22dda7
+record_count_date: 2026-11-30
+record_count_commit: 7e3b84e227dc09a7cd2125e8bce63663df3aa4b9
 record_count_source:
   path: data/antibiotics
   pattern: "*.yaml"

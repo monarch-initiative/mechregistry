@@ -27,9 +27,9 @@ domains:
   - pathways
   - organisms
 record_type: a gene product and the review of its existing GO annotations
-record_count: 12281
-record_count_date: 2026-11-23
-record_count_commit: 4e4df4b6c24df84765cce37b4b454f934fcb88eb
+record_count: 12899
+record_count_date: 2026-11-30
+record_count_commit: 34bf7af0b0764c238c685741907675cebee4daa7
 record_count_source:
   path: genes
   pattern: "*-ai-review.yaml"

@@ -26,7 +26,7 @@ domains:
   - microbiology
 record_type: a culture-media ingredient
 record_count: 2956
-record_count_date: 2026-11-23
+record_count_date: 2026-11-30
 record_count_commit: fa7e877c42b87a641990c304a2ead008fb93065e
 record_count_source:
   path: data/ingredients

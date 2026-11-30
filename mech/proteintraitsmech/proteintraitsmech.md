@@ -28,8 +28,8 @@ domains:
   - genomics
 record_type: a protein sequence, structure, function or evolution trait class
 record_count: 429421
-record_count_date: 2026-11-23
-record_count_commit: 84bf8bb4062f17e99f8461e787e476b634207b4e
+record_count_date: 2026-11-30
+record_count_commit: 8ba82ad064765b47a6002ed2899f5e40e64c326a
 record_count_source:
   path: data/traits
   pattern: "*.yaml"

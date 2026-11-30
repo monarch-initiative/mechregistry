@@ -23,7 +23,7 @@ domains:
   - chemistry and biochemistry
 record_type: a microbial pathway mechanism
 record_count: 283
-record_count_date: 2026-11-23
+record_count_date: 2026-11-30
 record_count_commit: d2f73822d650851193ce541d68c8ebd8ffac4907
 record_count_source:
   path: data/pathways

@@ -28,8 +28,8 @@ taxon:
   - NCBITaxon:2157
 record_type: a microbial community
 record_count: 512
-record_count_date: 2026-11-23
-record_count_commit: 6097f1ad3d47424b3cc092fc24cdb869aee5b539
+record_count_date: 2026-11-30
+record_count_commit: a8b26a5196e7652b88009087750fd0b594fdbaca
 record_count_source:
   path: kb/communities
   pattern: "*.yaml"
