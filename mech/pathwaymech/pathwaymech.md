@@ -22,9 +22,9 @@ domains:
   - microbiology
   - chemistry and biochemistry
 record_type: a microbial pathway mechanism
-record_count: 283
-record_count_date: 2026-11-30
-record_count_commit: d2f73822d650851193ce541d68c8ebd8ffac4907
+record_count: 285
+record_count_date: 2026-12-07
+record_count_commit: 042226f2b11c1442665c11e9089bb985acff9a61
 record_count_source:
   path: data/pathways
   pattern: "*.yaml"

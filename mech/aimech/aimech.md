@@ -22,9 +22,9 @@ domains:
   - machine learning
   - information technology
 record_type: an artificial intelligence concept
-record_count: 1931
-record_count_date: 2026-11-30
-record_count_commit: 9546cebd37ae87782a2e6a7e09fe9590a7f09e29
+record_count: 1932
+record_count_date: 2026-12-07
+record_count_commit: 7ea64992ae0eda4813e7855f4bf26510f4b0dc30
 record_count_source:
   path: data
   pattern: "*.yaml"

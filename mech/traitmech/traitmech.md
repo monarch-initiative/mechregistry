@@ -26,7 +26,7 @@ taxon:
   - NCBITaxon:2157
 record_type: a microbial ecophysiological trait
 record_count: 1130
-record_count_date: 2026-11-30
+record_count_date: 2026-12-07
 record_count_commit: 664f5de69dcfc2125e84653a9ca1ebd835436b36
 record_count_source:
   path: data/traits

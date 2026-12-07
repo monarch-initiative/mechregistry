@@ -24,7 +24,7 @@ domains:
   - environment
 record_type: a critical mineral, element or secondary resource
 record_count: 713
-record_count_date: 2026-11-30
+record_count_date: 2026-12-07
 record_count_commit: b4266e6202ce391f5e96ba7e11662ae3e53469c1
 record_count_source:
   path: data/records

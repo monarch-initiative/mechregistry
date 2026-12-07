@@ -27,9 +27,9 @@ domains:
 record_type: >-
   a knowledge resource (knowledge graph, data source, ontology, data model or aggregator) and
   its products
-record_count: 1230
-record_count_date: 2026-11-30
-record_count_commit: b3615ff460e53016f96b255e3d5337e5e57c0a95
+record_count: 1238
+record_count_date: 2026-12-07
+record_count_commit: 4b1392de4af69e9da349e94d758c2027a9a872b9
 record_count_source:
   path: resource
   pattern: "*.md"

@@ -22,7 +22,7 @@ domains:
   - pathways
 record_type: a natural product chemical structure
 record_count: 3136
-record_count_date: 2026-11-30
+record_count_date: 2026-12-07
 record_count_commit: fb633bbe28a4a74e2916a8fb9cf572b98505312b
 record_count_source:
   path: data/natural_products
