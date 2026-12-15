@@ -25,9 +25,9 @@ taxon:
   - NCBITaxon:2
   - NCBITaxon:2157
 record_type: a microbial habitat or environment
-record_count: 3209
-record_count_date: 2026-12-07
-record_count_commit: cb7e16bb2ff939306cced3a618deeb3ed50cd035
+record_count: 3220
+record_count_date: 2026-12-15
+record_count_commit: 201b83d4b84f357acf5fa2e0d6027ad35106e414
 record_count_source:
   path: data/habitats
   pattern: "*.yaml"

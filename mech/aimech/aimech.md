@@ -23,8 +23,8 @@ domains:
   - information technology
 record_type: an artificial intelligence concept
 record_count: 1932
-record_count_date: 2026-12-07
-record_count_commit: 7ea64992ae0eda4813e7855f4bf26510f4b0dc30
+record_count_date: 2026-12-15
+record_count_commit: 2a672f9e5b977603cfecbe089b89d76c64c9690f
 record_count_source:
   path: data
   pattern: "*.yaml"

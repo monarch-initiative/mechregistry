@@ -32,8 +32,8 @@ taxon:
   - NCBITaxon:2157
 record_type: a microbial taxon at species rank or below
 record_count: 626048
-record_count_date: 2026-12-07
-record_count_commit: 112cd752949da0fbb18cdfdeb1663b5dc5514c8f
+record_count_date: 2026-12-15
+record_count_commit: 244357c5b353bae369a2dc6927fe93603b93e20f
 record_count_source:
   path: data/taxa
   pattern: "*.yaml"

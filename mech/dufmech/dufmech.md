@@ -22,8 +22,8 @@ domains:
   - microbiology
 record_type: a Pfam domain family of unknown function
 record_count: 8296
-record_count_date: 2026-12-07
-record_count_commit: 8b52214b7e3f0be0765088c8b58538ba43fce49c
+record_count_date: 2026-12-15
+record_count_commit: d298d0d7a50d5d77e59f23927d6562db7675bb98
 record_count_source:
   path: data/families
   pattern: "*.yaml"

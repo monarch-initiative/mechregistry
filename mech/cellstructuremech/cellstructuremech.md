@@ -29,8 +29,8 @@ taxon:
   - NCBITaxon:2157
 record_type: a microbial cell structure or multi-protein complex
 record_count: 1022
-record_count_date: 2026-12-07
-record_count_commit: e3dfd6825d4f452a5381eb843f3371bad1db6819
+record_count_date: 2026-12-15
+record_count_commit: fe6b182c05ac36ab25f032375887b053303ff468
 record_count_source:
   path: data/structures
   pattern: "*.yaml"

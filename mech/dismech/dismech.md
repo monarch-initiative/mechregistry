@@ -32,9 +32,9 @@ domains:
 taxon:
   - NCBITaxon:9606
 record_type: a human disorder or disorder subtype
-record_count: 4435
-record_count_date: 2026-12-07
-record_count_commit: d9dd1f3c32d3818a57413e2f5c0180f7aeeb1c84
+record_count: 4668
+record_count_date: 2026-12-15
+record_count_commit: a16a1172e88a3eb9c82dd8bf6c92b739a989ae2e
 record_count_source:
   path: kb/disorders
   pattern: "*.yaml"

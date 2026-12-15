@@ -28,8 +28,8 @@ record_type: >-
   a knowledge resource (knowledge graph, data source, ontology, data model or aggregator) and
   its products
 record_count: 1238
-record_count_date: 2026-12-07
-record_count_commit: 4b1392de4af69e9da349e94d758c2027a9a872b9
+record_count_date: 2026-12-15
+record_count_commit: fe30f8e42cdc37f0ba5db1b11fdbc4cf3b44c852
 record_count_source:
   path: resource
   pattern: "*.md"
