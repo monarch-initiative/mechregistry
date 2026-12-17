@@ -8,8 +8,9 @@ A Mech keeps one validated record per entity, with a LinkML schema, ontology-gro
 identifiers, cited evidence and an append-only curation history. AI agents write most of it
 and people review it. The canonical Mech is [DisMech](https://dismech.monarchinitiative.org/).
 The eighteen Mechs of the [X-Mech suite](https://culturebotai.github.io/mechs/) follow
-its pattern, and so does [SOMAMech](https://github.com/EHS-Data-Standards/somamech), which
-extracts environmental health papers. The registry also lists Mech-like resources such as
+its pattern. So do [SOMAMech](https://github.com/EHS-Data-Standards/somamech), which
+extracts environmental health papers, and [EcoMech](https://github.com/diatomsRcool/ecomech),
+which covers ecosystem processes. The registry also lists Mech-like resources such as
 [ai-gene-review](https://github.com/ai4curation/ai-gene-review), which reviews existing GO
 annotations with the same practices, and KG-Registry itself.
 
